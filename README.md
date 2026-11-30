@@ -36,6 +36,8 @@ irm https://raw.githubusercontent.com/linxule/carrel/main/install.ps1 | iex
 
 Then open Claude Desktop, select the **Code** tab, open your research folder and type `/carrel-setup`.
 
+The Carrel CLI requires Python 3.11.5 or newer. If you use Python 3.11.0–3.11.4, select a newer interpreter for the CLI installation.
+
 If you already have Claude Code and uv, you can install the 2 parts yourself:
 
 ```bash
